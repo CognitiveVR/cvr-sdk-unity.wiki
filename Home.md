@@ -48,10 +48,9 @@ Navigate back to our dashboard, once again to the *test* branch of your product,
 ![Integrations Tab](img/integrationstab.png)
 =======
 ![Product ID](wiki/img/integrationstab.png)
->>>>>>> 2992d07980472c671c5afb8f198ec38e89007821
 
 Click on *Enable*.
 
 Now switch back to your Unity project and run the scene in the Editor. If you switch back to our dashboard once again, you will see your data start streaming in to our cloud!
 
-![Integrations Data](img/integrationdetail.png)
+![Integrations Data](wiki/img/integrationdetail.png)
