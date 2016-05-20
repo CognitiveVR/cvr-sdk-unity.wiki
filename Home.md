@@ -1,6 +1,6 @@
 ![Welcome](img/header-photo.png)
 
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/1tKwxaoTalU/0.jpg)](https://www.youtube.com/watch?v=1tKwxaoTalU)
+[![](http://img.youtube.com/vi/1tKwxaoTalU/0.jpg)](https://www.youtube.com/watch?v=1tKwxaoTalU)
 
 ### **Step 1**: Download and install
 
@@ -28,7 +28,24 @@ CognitiveVR.InitParams initParams = CognitiveVR.InitParams.create(
 Core.init(initParams, delegate(Error initError) {});
 ```
 
+Now we need to find your product ID.
 
-### **Step 3**: Send some data
+### **Step 3**: Get your product ID
 
 [Sign up](https://dashboard.cognitivevr.io/signup) for an account.
+
+After logging in, create a product and go to the `test` branch. Highlight and copy the product ID displayed in the address bar.
+
+![Product ID](img/product-id-url.png)
+
+Now we can replace the `"my-product-id"` in your *start* function with the correct product id. In this example, we would use `"demoorg-demoproduct-test"`
+
+### **Step 4**: Send data!
+
+Navigate back to our dashboard, once again to the *test* branch of your product, and click on the *Integration* tab.
+
+![Product ID](img/integrationstab.png)
+
+Click on *Enable*.
+
+Now switch back to your Unity project and run the scene in the Editor. If you switch back to our dashboard once again, you will see your data start streaming in to our cloud!
