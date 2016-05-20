@@ -1,4 +1,4 @@
-![Welcome](img/header-photo.png)
+![Welcome](wiki/img/header-photo.png)
 
 [![](http://img.youtube.com/vi/1tKwxaoTalU/0.jpg)](https://www.youtube.com/watch?v=1tKwxaoTalU)
 
