@@ -36,7 +36,7 @@ Now we need to find your product ID.
 
 After logging in, create a product and go to the `test` branch. Highlight and copy the product ID displayed in the address bar.
 
-![Product ID](img/product-id-url.png)
+![Product ID](wiki/img/product-id-url.png)
 
 Now we can replace the `"my-product-id"` in your *start* function with the correct product id. In this example, we would use `"demoorg-demoproduct-test"`
 
@@ -44,7 +44,7 @@ Now we can replace the `"my-product-id"` in your *start* function with the corre
 
 Navigate back to our dashboard, once again to the *test* branch of your product, and click on the *Integration* tab.
 
-![Product ID](img/integrationstab.png)
+![Product ID](wiki/img/integrationstab.png)
 
 Click on *Enable*.
 
