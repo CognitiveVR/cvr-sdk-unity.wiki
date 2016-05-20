@@ -44,10 +44,7 @@ Now we can replace the `"my-product-id"` in your *start* function with the corre
 
 Navigate back to our dashboard, once again to the *test* branch of your product, and click on the *Integration* tab.
 
-<<<<<<< HEAD
-![Integrations Tab](img/integrationstab.png)
-=======
-![Product ID](wiki/img/integrationstab.png)
+![Integrations Tab](wiki/img/integrationstab.png)
 
 Click on *Enable*.
 
