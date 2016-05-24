@@ -1,4 +1,4 @@
-![Welcome](img/header-photo.png)
+![Welcome](wiki/img/header-photo.png)
 
 [![](http://img.youtube.com/vi/1tKwxaoTalU/0.jpg)](https://www.youtube.com/watch?v=1tKwxaoTalU)
 
@@ -44,14 +44,10 @@ Now we can replace the `"my-product-id"` in your *start* function with the corre
 
 Navigate back to our dashboard, once again to the *test* branch of your product, and click on the *Integration* tab.
 
-<<<<<<< HEAD
-![Integrations Tab](img/integrationstab.png)
-=======
-![Product ID](wiki/img/integrationstab.png)
->>>>>>> 2992d07980472c671c5afb8f198ec38e89007821
+![Integration  ID](wiki/img/integrationstab.png)
 
 Click on *Enable*.
 
 Now switch back to your Unity project and run the scene in the Editor. If you switch back to our dashboard once again, you will see your data start streaming in to our cloud!
 
-![Integrations Data](img/integrationdetail.png)
+![Integrations Data](wiki/img/integrationdetail.png)
