@@ -12,20 +12,22 @@
 
 Open your main game controller script. This could be literally called `GameController.cs` or `GameManager.cs`. Within this script you need to add two simple lines of code to get started.
 
-First, add the CognitiveVR namespace at the top:
+---
+***Optional:*** *add the CognitiveVR namespace at the top. This enables you to stop writing ```CognitiveVR``` before all of your data transactions. In our examples, we include the namespace every time for explainatory and clarity purposes.*
 
 ```c#
 using CognitiveVR;
 ```
+---
 
-Next, add this within your *start* function.
+Add this within your *start* function.
 
 ```c#
 CognitiveVR.InitParams initParams = CognitiveVR.InitParams.create(
    "my-product-id"
 );
 
-Core.init(initParams, delegate(Error initError) {});
+CognitiveVR.Core.init(initParams, delegate(CognitiveVR.Error initError) {});
 ```
 
 Now we need to find your product ID.
