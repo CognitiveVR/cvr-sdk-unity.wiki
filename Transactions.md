@@ -18,7 +18,7 @@ CognitiveVR.Instrumentation.Transaction("Ninja Star Thrown").beginAndEnd();
 
 Result:
 
-![Instant Transaction](img/InstantaneousTransaction.png)
+![Instant Transaction](img/instantaneous-transaction.png)
 
 ### Extended Transactions
 
