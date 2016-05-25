@@ -1,4 +1,4 @@
-![Welcome](img/transactions-header.png)
+![Welcome](wiki/img/transactions-header.png)
 
 Transactions are the primary way CognitiveVR collects data from your product. Sending custom events with our platform is as easy as adding a line of code.
 
@@ -18,7 +18,7 @@ CognitiveVR.Instrumentation.Transaction("Ninja Star Thrown").beginAndEnd();
 
 Result:
 
-![Instant Transaction](img/InstantaneousTransaction.png)
+![Instant Transaction](wiki/img/InstantaneousTransaction.png)
 
 ### Extended Transactions
 
