@@ -1,10 +1,14 @@
 ![Welcome](img/transactions-header.png)
 
-Transactions are the primary way CognitiveVR collects data from your product. Sending custom events with our platform is as easy as adding a line of code.
+**Transactions** are the primary way CognitiveVR collects telemetry data (user actions) from your product. Other analytics platforms may have referred to these as *events* or *data points*. Calling them transactions allows us to go beyond simple one-off events with no context. Transactions can be instant *or* take time to complete. Transactions can also have other transactions nested within them. Nested and extended transactions allows our platform to contextualize all of your data at all times. This means that every single data point is tied to other data points, which are in turn tied to users or devices. 
 
-There is no need to add custom events on our dashboard. Simply send transactions and our platform will automatically contextualize them, no set-up required.
+There is no need to add custom variables or transactions on our dashboard. Simply send transactions and our platform will automatically contextualize them, no set-up required.
 
-Transactions are the primary way CognitiveVR collects telemetry and events. A transaction can be an Instant Transaction, Extended Transaction, or a Nested Transaction. All of these transactions work the same, but the more you use Nested and Extended Transactions, the more contextualization you get.
+There are three types of transactions: Instant Transaction, Extended Transaction, or a Nested Transaction. All of these transactions work the same, but the more you use Nested and Extended Transactions, the more contextualization you get.
+
+Transactions also automatically record x,y,z coordinates automatically. This allows us to map every single transaction to a specific point in your VR experience. In conjunction with visual telemetry (gaze tracking), transactional coordinates gives you the ability to map out how your users are interacting with your product at a 3d level.
+
+[![Data Graph](img/datagraph.png)](img/datagraph.png)
 
 ----
 
@@ -17,7 +21,7 @@ CognitiveVR.Instrumentation.Transaction("Ninja Star Thrown").beginAndEnd();
 ```
 
 
-Result:
+**Result:**
 
 ![Instant Transaction](img/instantaneous-transaction.png)
 
@@ -51,7 +55,7 @@ void EndGame(bool didWin)
   }
 ```
 
-Result:
+**Result:**
 
 ![Extended Transaction](img/extended-transaction.png)
 
