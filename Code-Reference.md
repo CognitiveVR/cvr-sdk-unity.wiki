@@ -1,6 +1,14 @@
 ![Code Reference](img/codereference-header.png)
 
-## Initialization
+- [Initialization](#initialization)
+- [Sessions](#sessions)
+- [Users](#users)
+- [Devices](#devices)
+- [Transactions](#transactions)
+- [Collections](#collections)
+- [Tuning Variables](#tuning-variables)
+
+# Initialization
 
 ##### Use the namespace (optional)
 
@@ -41,8 +49,7 @@ CognitiveVR.Core.init(initParams, delegate(CognitiveVR.Error initError) {
 });
 ```
 
-----
-## Sessions
+# Sessions
 ##### Begin a session
 ```csharp
     CognitiveVR.Plugins.Session.Transaction().begin();
@@ -53,18 +60,22 @@ CognitiveVR.Core.init(initParams, delegate(CognitiveVR.Error initError) {
     CognitiveVR.Plugins.Session.Transaction().end();
 ```
 
-----
-## Users and Devices
+# Users
 ```csharp
-        // If a user is not set at init, we can register a user later on. 
-        CognitiveVR.EntityInfo user = CognitiveVR.EntityInfo.createUserInfo(
-            "John Smith",
-            properties: new Dictionary<string, object> { { "PremiumUser", true }, { "SignUpPromotionUsed", "FreeMonthTrial" } }
-        );
+CognitiveVR.EntityInfo myNewUser = CognitiveVR.EntityInfo.createUserInfo(
+    "John Smith",
+    properties: new Dictionary<string, object> {
+        { "PremiumUser", true },
+        { "SignUpPromotionUsed", "FreeMonthTrial" }
+    }
+);
+
+CognitiveVR.Core.registerUser(myNewUser, delegate(CognitiveVR.Error registerError) {});
 ```
 
-----
-## Transactions
+# Devices
+
+# Transactions
 
 ##### Instant Transaction
 ```csharp
@@ -81,9 +92,9 @@ CognitiveVR.Instrumentation.Transaction("An Event Started").begin();
 CognitiveVR.Instrumentation.Transaction("An Event Ended").end();
 ```
 
-----
-## Tuning Variables
+# Collections
 
-----
-## Collections
+# Tuning Variables
+
+
 
