@@ -20,7 +20,7 @@ using CognitiveVR;
 
 ```csharp
 CognitiveVR.InitParams initParams = CognitiveVR.InitParams.create(
-   "enter-your-product-id-here"
+   "yourcompanyname1234-productname-test"
 );
 
 CognitiveVR.Core.init(initParams, delegate(CognitiveVR.Error initError) {
@@ -34,7 +34,7 @@ CognitiveVR.Core.init(initParams, delegate(CognitiveVR.Error initError) {
 
 ```csharp
 CognitiveVR.InitParams initParams = CognitiveVR.InitParams.create(
-        "enter-your-product-id-here"
+        "yourcompanyname1234-productname-test",
 
         CognitiveVR.EntityInfo.createUserInfo("John Smith"),
         
@@ -50,6 +50,8 @@ CognitiveVR.Core.init(initParams, delegate(CognitiveVR.Error initError) {
 ```
 
 # Sessions
+A Session Transaction should begin from your main menu. It will help contextualize game events and could contain nested transactions (such as "level"). For an explanation about nested transactions, refer to the Transactions page [here](https://github.com/CognitiveVR/cvr-sdk-unity/wiki/Transactions)
+
 ##### Begin a session
 ```csharp
     CognitiveVR.Plugins.Session.Transaction().begin();
@@ -60,7 +62,8 @@ CognitiveVR.Core.init(initParams, delegate(CognitiveVR.Error initError) {
     CognitiveVR.Plugins.Session.Transaction().end();
 ```
 
-# Users
+# User Info
+This can be used to track a user across multiple devices. A user's unique Steam ID is a good value to use as the userID.
 ```csharp
 CognitiveVR.EntityInfo myNewUser = CognitiveVR.EntityInfo.createUserInfo(
     "John Smith",
@@ -73,9 +76,11 @@ CognitiveVR.EntityInfo myNewUser = CognitiveVR.EntityInfo.createUserInfo(
 CognitiveVR.Core.registerUser(myNewUser, delegate(CognitiveVR.Error registerError) {});
 ```
 
-# Devices
+# Device Info
+This is sent automatically during Core.Init().
 
 # Transactions
+For an explanation about transactions, refer to the Transactions page [here](https://github.com/CognitiveVR/cvr-sdk-unity/wiki/Transactions)
 
 ##### Instant Transaction
 ```csharp
@@ -93,8 +98,19 @@ CognitiveVR.Instrumentation.Transaction("An Event Ended").end();
 ```
 
 # Collections
+Collections can be used to update variables, such as in-game currency
+```csharp
+CognitiveVR.Instrumentation.updateCollection("gems", currentGemCount, -itemCost, true);
+```
 
 # Tuning Variables
+Tuning variables allow you to adjust your experience based on a segment of your users. Tuning variables are defined in the cognitiveVR Dashboard
 
+```csharp
+if (CognitiveVR.Tuning.getVar<bool>("premium", false))
+{
+    Debug.Log(CognitiveVR.Tuning.getVar<float>("welcomeTime", 3.0f));
+}
+```
 
 
